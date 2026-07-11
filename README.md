@@ -1,7 +1,7 @@
 # Predictive maintenance analysis - AI4I 2020 Dataset
-A first experience in exploring into failure patterns using the AI4I 2020 Predictive Maintenance datset, amalyzed with plain Python (no pandas)
+A first exploration into failure patterns using the AI4I 2020 Predictive Maintenance datset, analyzed with plain Python (no pandas)
 ## Dataset
-10,000 rows of simulated industrial machine data including sensor readings (torque, rotational speed, tool wear, temperature) and whether there was a machine failure. Dataset availabe on Kggle/UCI as the "AI4I 2020 Predictive Maintenance Dataset".
+10,000 rows of simulated industrial machine data including sensor readings (torque, rotational speed, tool wear, temperature) and whether there was a machine failure.Dataset available on [Kaggle](https://www.kaggle.com/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020) as the "AI4I 2020 Predictive Maintenance Dataset".
 ## Questions Explored
 1. **Overall failure rate** — What fraction of machines failed?
 2. **Tool wear vs failure** — Do machines that fail show higher tool wear?
